@@ -1,0 +1,75 @@
+{
+  "siteTitle": "Portfolio",
+  "desktopTitle": "MY DIGITAL WORKSPACE",
+  "desktopSubtitle": "Open an app to explore my portfolio",
+  "welcomeEyebrow": "WELCOME TO MY WORKSPACE",
+  "welcomeButton": "Open About Me",
+  "menu": {
+    "file": "File",
+    "window": "Window",
+    "help": "Help"
+  },
+  "sections": {
+    "projects": {
+      "eyebrow": "SELECTED WORK",
+      "title": "Projects & experiments.",
+      "subtitle": "Choose a project to inspect its features and technology stack."
+    },
+    "skills": {
+      "eyebrow": "MY TOOLKIT",
+      "title": "Technology I work with.",
+      "subtitle": "A practical stack for backend services, web interfaces and AI-powered features."
+    },
+    "services": {
+      "eyebrow": "HOW I CAN HELP",
+      "title": "Development services.",
+      "subtitle": "Small, clearly scoped services for founders, businesses and development teams."
+    },
+    "resume": {
+      "eyebrow": "RESUME",
+      "title": "Education & developer journey.",
+      "subtitle": "Download the latest PDF resume."
+    },
+    "contact": {
+      "eyebrow": "GET IN TOUCH",
+      "title": "Let's build something.",
+      "subtitle": "Share a little about your project and your email application will open with a prepared message."
+    },
+    "assistant": {
+      "title": "Portfolio AI Assistant",
+      "subtitle": "A guided assistant about my skills & projects",
+      "description": "Ask questions about my technical stack, project experience, AI interests or freelance services.",
+      "placeholder": "Ask about my projects, skills...",
+      "suggestions": [
+        "What projects have you built?",
+        "What do you know about Spring AI?",
+        "What services do you offer?"
+      ]
+    },
+    "wallpaper": {
+      "eyebrow": "PERSONALIZE",
+      "title": "Choose your desktop wallpaper.",
+      "subtitle": "Select a background to change the look and feel of your portfolio desktop."
+    }
+  },
+  "contact": {
+    "emailLabel": "EMAIL",
+    "fiverrLabel": "Fiverr profile",
+    "submitLabel": "Prepare email enquiry",
+    "formNote": "This is a mailto form; it does not send or store messages on a server."
+  },
+  "resume": {
+    "filename": "Resume.pdf",
+    "downloadLabel": "Download",
+    "notice": "Place your real PDF in your CMS assets folder and set its public URL in profile.json."
+  },
+  "assistant": {
+    "conversationLabel": "Conversation",
+    "clearLabel": "Clear chat",
+    "demoNotice": "Demo mode: responses come from your GitHub assistant.json knowledge base."
+  },
+  "wallpaper": {
+    "previewLabel": "Preview",
+    "savedNotice": "Your wallpaper choice is saved in this browser."
+  }
+}

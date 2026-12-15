@@ -1,0 +1,66 @@
+[
+  {
+    "id": "about",
+    "name": "About Me",
+    "icon": "UserRound",
+    "color": "from-sky-500 to-blue-600",
+    "subtitle": "A quick introduction",
+    "enabled": true
+  },
+  {
+    "id": "projects",
+    "name": "Projects",
+    "icon": "FolderGit2",
+    "color": "from-blue-500 to-indigo-600",
+    "subtitle": "Things I have built",
+    "enabled": true
+  },
+  {
+    "id": "skills",
+    "name": "Tech Stack",
+    "icon": "Code2",
+    "color": "from-violet-500 to-purple-600",
+    "subtitle": "Tools & technologies",
+    "enabled": true
+  },
+  {
+    "id": "services",
+    "name": "Services",
+    "icon": "BriefcaseBusiness",
+    "color": "from-emerald-500 to-teal-600",
+    "subtitle": "How I can help",
+    "enabled": true
+  },
+  {
+    "id": "resume",
+    "name": "Resume",
+    "icon": "FileText",
+    "color": "from-orange-500 to-rose-500",
+    "subtitle": "Experience & education",
+    "enabled": true
+  },
+  {
+    "id": "contact",
+    "name": "Contact",
+    "icon": "Mail",
+    "color": "from-pink-500 to-rose-600",
+    "subtitle": "Start a conversation",
+    "enabled": true
+  },
+  {
+    "id": "assistant",
+    "name": "AI Assistant",
+    "icon": "BrainCircuit",
+    "color": "from-fuchsia-500 to-violet-600",
+    "subtitle": "Ask about my work",
+    "enabled": true
+  },
+  {
+    "id": "wallpaper",
+    "name": "Wallpaper",
+    "icon": "Image",
+    "color": "from-cyan-500 to-blue-500",
+    "subtitle": "Personalize the desktop",
+    "enabled": true
+  }
+]

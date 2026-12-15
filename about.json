@@ -1,0 +1,30 @@
+{
+  "badge": "SOFTWARE · AI · FULL STACK",
+  "headline": "A Java Full-Stack & AI Developer building useful software.",
+  "summary": "A Java Full-Stack & AI Developer building secure backend systems, modern web applications and intelligent software experiences.",
+  "sectionEyebrow": "ABOUT ME",
+  "sectionTitle": "Engineering with purpose.",
+  "sectionSubtitle": "I enjoy turning practical problems into clean, useful software.",
+  "highlights": [
+    {
+      "title": "Backend-first",
+      "description": "Reliable APIs & systems"
+    },
+    {
+      "title": "Full-stack",
+      "description": "Responsive web experiences"
+    },
+    {
+      "title": "AI curious",
+      "description": "Practical AI integration"
+    }
+  ],
+  "featuredTechnologies": [
+    "Java",
+    "Spring Boot",
+    "React",
+    "Spring AI",
+    "RAG",
+    "MCP"
+  ]
+}
