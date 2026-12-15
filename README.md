@@ -123,3 +123,14 @@ Example `now.json`:
 ```
 
 Leave focus fields empty and `updates` as an empty array until you have real updates to publish. Do not publish private client information, credentials, or confidential work.
+
+
+## Dynamic wallpapers
+
+The desktop wallpaper picker includes four animated gradient presets:
+- `aurora-motion` — Aurora Motion
+- `ocean-motion` — Ocean Drift
+- `nebula-motion` — Cosmic Nebula
+- `sunset-motion` — Dreamy Sunset
+
+These are CSS animated backgrounds, so no video files or extra dependencies are required. The selected wallpaper is saved in the visitor's browser. To add or remove options, edit the `wallpapers` array in `settings.json`; each option needs an `id`, `name`, and `className`. Dynamic animations respect the visitor's reduced-motion accessibility setting.

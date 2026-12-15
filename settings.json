@@ -27,6 +27,30 @@
       "id": "minimal",
       "name": "Minimal Mist",
       "className": "wall-minimal"
+    },
+    {
+      "id": "aurora-motion",
+      "name": "Aurora Motion",
+      "className": "wall-aurora-motion",
+      "dynamic": true
+    },
+    {
+      "id": "ocean-motion",
+      "name": "Ocean Drift",
+      "className": "wall-ocean-motion",
+      "dynamic": true
+    },
+    {
+      "id": "nebula-motion",
+      "name": "Cosmic Nebula",
+      "className": "wall-nebula-motion",
+      "dynamic": true
+    },
+    {
+      "id": "sunset-motion",
+      "name": "Dreamy Sunset",
+      "className": "wall-sunset-motion",
+      "dynamic": true
     }
   ]
 }
