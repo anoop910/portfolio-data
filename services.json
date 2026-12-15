@@ -1,0 +1,46 @@
+[
+  {
+    "icon": "Server",
+    "title": "Spring Boot Backend",
+    "price": "From $15",
+    "desc": "REST APIs, CRUD modules, database integration, validation and backend bug fixes.",
+    "tags": [
+      "Java",
+      "Spring Boot",
+      "JPA"
+    ]
+  },
+  {
+    "icon": "ShieldCheck",
+    "title": "Authentication & Security",
+    "price": "From $25",
+    "desc": "JWT login, registration, Spring Security configuration and role-based access control.",
+    "tags": [
+      "JWT",
+      "RBAC",
+      "Spring Security"
+    ]
+  },
+  {
+    "icon": "BrainCircuit",
+    "title": "Spring AI Integration",
+    "price": "Custom quote",
+    "desc": "LLM integration, AI chat features, RAG workflows and vector search prototypes.",
+    "tags": [
+      "Spring AI",
+      "RAG",
+      "LLMs"
+    ]
+  },
+  {
+    "icon": "Code2",
+    "title": "React Frontend",
+    "price": "From $20",
+    "desc": "Responsive pages, dashboards, forms and API integration for web applications.",
+    "tags": [
+      "React",
+      "JavaScript",
+      "Tailwind"
+    ]
+  }
+]

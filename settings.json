@@ -1,0 +1,32 @@
+{
+  "defaultTheme": "light",
+  "defaultWallpaper": "sonoma",
+  "refreshIntervalSeconds": 300,
+  "wallpapers": [
+    {
+      "id": "sonoma",
+      "name": "Sonoma Bloom",
+      "className": "wall-sonoma"
+    },
+    {
+      "id": "ocean",
+      "name": "Midnight Ocean",
+      "className": "wall-ocean"
+    },
+    {
+      "id": "aurora",
+      "name": "Aurora Glow",
+      "className": "wall-aurora"
+    },
+    {
+      "id": "sunset",
+      "name": "Soft Sunset",
+      "className": "wall-sunset"
+    },
+    {
+      "id": "minimal",
+      "name": "Minimal Mist",
+      "className": "wall-minimal"
+    }
+  ]
+}

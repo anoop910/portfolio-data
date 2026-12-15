@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Backend",
+    "icon": "Server",
+    "items": [
+      "Java",
+      "Spring Boot",
+      "Spring Security",
+      "Spring Data JPA",
+      "Hibernate",
+      "REST APIs",
+      "WebFlux",
+      "Microservices"
+    ]
+  },
+  {
+    "name": "Frontend",
+    "icon": "Monitor",
+    "items": [
+      "React.js",
+      "JavaScript",
+      "HTML5",
+      "CSS3",
+      "Tailwind CSS",
+      "Vite"
+    ]
+  },
+  {
+    "name": "AI Engineering",
+    "icon": "BrainCircuit",
+    "items": [
+      "Spring AI",
+      "LLM Integration",
+      "RAG",
+      "Embeddings",
+      "Vector Databases",
+      "MCP"
+    ]
+  },
+  {
+    "name": "Tools & Data",
+    "icon": "Database",
+    "items": [
+      "MySQL",
+      "SQLite",
+      "Git",
+      "GitHub",
+      "Maven",
+      "Postman"
+    ]
+  }
+]

@@ -1,0 +1,46 @@
+{
+  "intro": "Hi! I'm the portfolio assistant. Ask me about Java, Spring Boot, React, Spring AI, projects or freelance services. This is a demo knowledge assistant until you connect a live Spring AI backend.",
+  "fallback": "Thanks for asking! For detailed project discussions, use the Contact app.",
+  "knowledge": [
+    {
+      "keywords": [
+        "spring ai",
+        "rag",
+        "mcp",
+        "ai"
+      ],
+      "answer": "AI focus: Spring AI, LLM integration, retrieval-augmented generation (RAG), embeddings, vector databases and MCP. The AI Knowledge Assistant is a planned portfolio build until a working demo is available."
+    },
+    {
+      "keywords": [
+        "project",
+        "loanlelo",
+        "infinistream"
+      ],
+      "answer": "Featured work includes LoanLeLo, an affiliate marketing platform using Spring Boot and React, and InfiniStream, a chunk-based video storage and streaming system using Java, Spring Boot and HTTP range requests."
+    },
+    {
+      "keywords": [
+        "skill",
+        "technology",
+        "stack"
+      ],
+      "answer": "The core stack includes Java, Spring Boot, Spring Security, Spring Data JPA, React, JavaScript, Tailwind CSS, MySQL, SQLite, Spring AI, RAG, embeddings and MCP."
+    },
+    {
+      "keywords": [
+        "hire",
+        "service",
+        "freelance"
+      ],
+      "answer": "Services include Spring Boot REST API development, JWT authentication and RBAC, React frontend development, and Spring AI/LLM integration."
+    },
+    {
+      "keywords": [
+        "contact",
+        "email"
+      ],
+      "answer": "You can reach me using the email address shown in the Contact app."
+    }
+  ]
+}

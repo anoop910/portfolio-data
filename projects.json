@@ -1,0 +1,68 @@
+[
+  {
+    "name": "LoanLeLo",
+    "type": "Affiliate Marketing Platform",
+    "description": "A web application for affiliate marketers, with a Java backend and a responsive React interface.",
+    "stack": [
+      "Spring Boot",
+      "WebFlux",
+      "Spring Security",
+      "React",
+      "Tailwind"
+    ],
+    "color": "from-violet-500 to-indigo-600",
+    "details": [
+      "Backend APIs and application workflows",
+      "Authentication and access control",
+      "Responsive React user interface",
+      "Data persistence with Spring Data JPA"
+    ],
+    "status": "Portfolio project",
+    "url": "",
+    "image": "assets/loanlelo.png"
+  },
+  {
+    "name": "InfiniStream",
+    "type": "Chunk-Based Video Streaming",
+    "description": "A video storage and streaming system designed around chunk uploads and range-based playback.",
+    "stack": [
+      "Java",
+      "Spring Boot",
+      "Telegram API",
+      "HTTP Range",
+      "SQLite"
+    ],
+    "color": "from-cyan-500 to-blue-600",
+    "details": [
+      "Chunk-oriented upload pipeline",
+      "External storage integration",
+      "HTTP range-based streaming",
+      "Queue-based processing and backpressure"
+    ],
+    "status": "Portfolio project",
+    "url": "",
+    "image": "assets/infinistream.png"
+  },
+  {
+    "name": "AI Knowledge Assistant",
+    "type": "RAG · Spring AI · MCP",
+    "description": "A planned demonstration project for asking questions over uploaded documents using retrieval-augmented generation.",
+    "stack": [
+      "Spring AI",
+      "RAG",
+      "Embeddings",
+      "Vector Store",
+      "React"
+    ],
+    "color": "from-emerald-500 to-teal-600",
+    "details": [
+      "Document ingestion and text extraction",
+      "Embedding generation and vector search",
+      "Context-grounded LLM responses",
+      "Optional MCP tool integration"
+    ],
+    "status": "Planned portfolio build",
+    "url": "",
+    "image": "assets/ai-assistant.png"
+  }
+]
