@@ -9,6 +9,7 @@ This public repository is the content source for the macOS-inspired React portfo
 | `profile.json` | Name, role, location, availability, bio, email, social URLs, resume URL |
 | `about.json` | About hero badge/headline/summary, technology chips, section heading and highlight cards |
 | `apps.json` | Desktop and Dock app names, order, icons, gradients, subtitles, visibility |
+| `now.json` | Current focus, active projects, learning topics, experiments and public development updates |
 | `ui.json` | Site title, macOS menu labels, desktop labels, section headings, contact labels, assistant prompts and wallpaper labels |
 | `projects.json` | Project names, descriptions, technology tags, gradient, image URL, status, details and project URL |
 | `skills.json` | Skill group names, icons and technology lists |
@@ -23,7 +24,7 @@ This public repository is the content source for the macOS-inspired React portfo
 ## App customization (`apps.json`)
 
 Each app object has:
-- `id`: must match a supported app view (`about`, `projects`, `skills`, `services`, `resume`, `contact`, `assistant`, `wallpaper`).
+- `id`: must match a supported app view (`about`, `projects`, `skills`, `services`, `resume`, `contact`, `assistant`, `wallpaper`, `now`).
 - `name`: label shown on desktop, Dock and window title.
 - `icon`: Lucide icon key supported by the app, e.g. `UserRound`, `FolderGit2`, `Code2`, `BriefcaseBusiness`, `FileText`, `Mail`, `BrainCircuit`, `Image`.
 - `color`: Tailwind gradient classes already included in the compiled app.
@@ -63,7 +64,7 @@ You can reorder apps by changing their order in this array. The current React ap
 
 ## Icon names
 
-Supported content icons include: `Server`, `ShieldCheck`, `BrainCircuit`, `Code2`, `Monitor`, `Database`, `UserRound`, `FolderGit2`, `BriefcaseBusiness`, `FileText`, `Mail`, `Image`, `Github`, `Linkedin`, `Sparkles`, `Globe`, `Terminal`, `Laptop`, `Palette`.
+Supported content icons include: `Server`, `ShieldCheck`, `BrainCircuit`, `Code2`, `Monitor`, `Database`, `UserRound`, `FolderGit2`, `BriefcaseBusiness`, `FileText`, `Mail`, `Image`, `Github`, `Linkedin`, `Sparkles`, `Globe`, `Terminal`, `Laptop`, `Palette`, `Activity`.
 
 ## Connect the React app
 
@@ -89,3 +90,36 @@ Set `profile.json`'s `resume` property to the PDF URL. Do not publish passwords,
 ## AI assistant
 
 `assistant.json` drives the current keyword-matching demo assistant. It is not a live LLM. To enable actual generative chat, connect a Spring Boot + Spring AI backend and keep all model credentials on the server.
+
+
+## Now & Building app
+
+The `now` app is added to the desktop, Dock and Launchpad. Edit `now.json` to publish your current focus and short developer updates. The activity feed supports these categories: `build`, `learn`, `experiment`, and `note`.
+
+Example `now.json`:
+
+```json
+{
+  "statusLabel": "BUILDING IN PUBLIC",
+  "headline": "What I'm working on now.",
+  "intro": "A short introduction to your current work.",
+  "lastUpdated": "2026-12-15",
+  "currentlyBuilding": "Describe the project you're actively building.",
+  "currentlyLearning": "Describe what you're learning.",
+  "exploring": "Describe an idea or technology you're exploring.",
+  "updates": [
+    {
+      "id": "first-update",
+      "date": "2026-12-15",
+      "category": "build",
+      "title": "A small development milestone",
+      "project": "Project name",
+      "content": "What changed, what you learned, or what you plan to do next.",
+      "tags": ["Java", "Spring Boot"],
+      "link": ""
+    }
+  ]
+}
+```
+
+Leave focus fields empty and `updates` as an empty array until you have real updates to publish. Do not publish private client information, credentials, or confidential work.

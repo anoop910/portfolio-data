@@ -62,5 +62,13 @@
     "color": "from-cyan-500 to-blue-500",
     "subtitle": "Personalize the desktop",
     "enabled": true
+  },
+  {
+    "id": "now",
+    "name": "Now & Building",
+    "icon": "Activity",
+    "color": "from-blue-500 to-cyan-500",
+    "subtitle": "What I'm building lately",
+    "enabled": true
   }
 ]
