@@ -1,10 +1,144 @@
+
 {
   "statusLabel": "BUILDING IN PUBLIC",
-  "headline": "What I'm working on now.",
-  "intro": "A running journal of what I'm building, learning and exploring. I share progress, small wins and lessons along the way.",
-  "lastUpdated": "",
-  "currentlyBuilding": "",
-  "currentlyLearning": "",
-  "exploring": "",
-  "updates": []
+  "headline": "Building, learning and experimenting.",
+  "intro": "Welcome to my developer journal! Follow my journey as I build software projects, explore backend engineering, learn new technologies and experiment with AI.",
+  "lastUpdated": "2026-12-15",
+
+  "currentlyBuilding": "Developing my personal macOS-inspired portfolio and working on Java and Spring Boot projects.",
+  "currentlyLearning": "Apache Kafka, Java Collections, Spring AI, RAG and Model Context Protocol.",
+  "exploring": "AI-powered applications, scalable video streaming, automation and computer vision.",
+
+  "updates": [
+    {
+      "id": "build-001",
+      "date": "2026-12-15",
+      "category": "build",
+      "title": "Building my macOS-inspired developer portfolio",
+      "project": "Personal Portfolio",
+      "content": "Creating an interactive developer portfolio inspired by macOS. Working with React, Vite and Tailwind CSS, including desktop windows, Dock, Launchpad and a public development journal.",
+      "tags": ["React", "Vite", "Tailwind CSS", "JavaScript"],
+      "link": ""
+    },
+    {
+      "id": "build-002",
+      "date": "2026-12-15",
+      "category": "build",
+      "title": "InfiniStream - Video streaming platform",
+      "project": "InfiniStream",
+      "content": "Exploring a video streaming architecture using Java, Spring Boot and Telegram storage. The goal is to upload video chunks and stream content without merging all chunks into a single file.",
+      "tags": ["Java", "Spring Boot", "HLS", "HTTP Range", "Telegram API"],
+      "link": ""
+    },
+    {
+      "id": "build-003",
+      "date": "2026-12-15",
+      "category": "build",
+      "title": "Developing ResumeIQ",
+      "project": "ResumeIQ",
+      "content": "Working on a resume parsing and retrieval-augmented generation application. Exploring document processing, embeddings, vector search and semantic retrieval.",
+      "tags": ["Python", "RAG", "FAISS", "LangChain", "Docling"],
+      "link": ""
+    },
+    {
+      "id": "build-004",
+      "date": "2026-12-15",
+      "category": "build",
+      "title": "LoanLeLo - Affiliate marketing platform",
+      "project": "LoanLeLo",
+      "content": "Developed an affiliate marketing tool using Spring Boot, WebFlux, Spring Data JPA, Spring Security and React.",
+      "tags": ["Java", "Spring Boot", "WebFlux", "React", "MySQL"],
+      "link": ""
+    },
+    {
+      "id": "learn-001",
+      "date": "2026-12-15",
+      "category": "learn",
+      "title": "Learning Apache Kafka",
+      "project": "Backend Engineering",
+      "content": "Studying distributed event streaming, Kafka architecture, producers, consumers, brokers, topics, partitions, offsets and consumer groups.",
+      "tags": ["Apache Kafka", "Java", "Microservices"],
+      "link": ""
+    },
+    {
+      "id": "learn-002",
+      "date": "2026-12-15",
+      "category": "learn",
+      "title": "Advanced Java Collections Framework",
+      "project": "Java Interview Preparation",
+      "content": "Studying List, Set, Map, Queue, HashMap internals, hashing, collision handling, time complexity, memory behavior and collection implementation details.",
+      "tags": ["Java", "Collections", "Data Structures", "Algorithms"],
+      "link": ""
+    },
+    {
+      "id": "learn-003",
+      "date": "2026-12-15",
+      "category": "learn",
+      "title": "Exploring Spring AI",
+      "project": "AI Application Development",
+      "content": "Learning how to integrate AI models into Java applications using Spring AI, model integrations, prompt engineering and AI-powered services.",
+      "tags": ["Java", "Spring AI", "LLM", "AI"],
+      "link": ""
+    },
+    {
+      "id": "learn-004",
+      "date": "2026-12-15",
+      "category": "learn",
+      "title": "Understanding RAG and MCP",
+      "project": "AI Engineering",
+      "content": "Exploring retrieval-augmented generation, vector databases, embeddings, context retrieval and Model Context Protocol for connecting AI applications with external tools.",
+      "tags": ["RAG", "MCP", "Vector Database", "AI Agents"],
+      "link": ""
+    },
+    {
+      "id": "learn-005",
+      "date": "2026-12-15",
+      "category": "learn",
+      "title": "Improving SQL and database knowledge",
+      "project": "Database Engineering",
+      "content": "Practising SQL queries, joins, normalization, grouping, aggregate functions, subqueries and department-wise salary queries.",
+      "tags": ["SQL", "MySQL", "Database", "DBMS"],
+      "link": ""
+    },
+    {
+      "id": "experiment-001",
+      "date": "2026-12-15",
+      "category": "experiment",
+      "title": "AI-powered video generation",
+      "project": "AI Animation",
+      "content": "Experimenting with automated cinematic 3D animation generation using Blender, Python, FFmpeg and AI-assisted video planning.",
+      "tags": ["Python", "Blender", "AI", "FFmpeg", "Video Generation"],
+      "link": ""
+    },
+    {
+      "id": "experiment-002",
+      "date": "2026-12-15",
+      "category": "experiment",
+      "title": "Building a low-cost autonomous vehicle prototype",
+      "project": "Autonomous Vehicle Research",
+      "content": "Exploring a low-cost autonomous vehicle concept using smartphone processing, object detection and external sensors. Investigating computer vision approaches for rural-road navigation.",
+      "tags": ["Computer Vision", "YOLO", "Android", "Sensors", "Python"],
+      "link": ""
+    },
+    {
+      "id": "experiment-003",
+      "date": "2026-12-15",
+      "category": "experiment",
+      "title": "Exploring local AI models",
+      "project": "Local AI Research",
+      "content": "Experimenting with locally hosted language models, Ollama, model deployment and connecting AI models with Java applications.",
+      "tags": ["Ollama", "LLM", "Java", "Spring AI"],
+      "link": ""
+    },
+    {
+      "id": "experiment-004",
+      "date": "2026-12-15",
+      "category": "experiment",
+      "title": "Exploring real-time video streaming",
+      "project": "InfiniStream Research",
+      "content": "Investigating chunk-based video processing, HTTP range requests, buffering, backpressure and streaming performance.",
+      "tags": ["Video Streaming", "Java", "HTTP", "HLS", "Backend"],
+      "link": ""
+    }
+  ]
 }
