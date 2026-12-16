@@ -1,68 +1,144 @@
 [
   {
-    "name": "LoanLeLo",
-    "type": "Affiliate Marketing Platform",
-    "description": "A web application for affiliate marketers, with a Java backend and a responsive React interface.",
-    "stack": [
-      "Spring Boot",
-      "WebFlux",
-      "Spring Security",
-      "React",
-      "Tailwind"
-    ],
-    "color": "from-violet-500 to-indigo-600",
-    "details": [
-      "Backend APIs and application workflows",
-      "Authentication and access control",
-      "Responsive React user interface",
-      "Data persistence with Spring Data JPA"
-    ],
-    "status": "Portfolio project",
-    "url": "",
-    "image": "assets/loanlelo.png"
-  },
-  {
     "name": "InfiniStream",
-    "type": "Chunk-Based Video Streaming",
-    "description": "A video storage and streaming system designed around chunk uploads and range-based playback.",
+    "type": "Telegram-Based Video Upload & Streaming Platform",
+    "description": "A full-stack video upload and streaming platform that stores video chunks through the Telegram Bot API while maintaining video and chunk metadata in a Spring Boot backend. The React frontend supports upload workflows and video playback.",
     "stack": [
       "Java",
       "Spring Boot",
-      "Telegram API",
+      "Spring Security",
+      "Spring Data JPA",
+      "React",
+      "Axios",
+      "Telegram Bot API",
+      "SQLite",
       "HTTP Range",
-      "SQLite"
+      "Maven"
     ],
     "color": "from-cyan-500 to-blue-600",
     "details": [
-      "Chunk-oriented upload pipeline",
-      "External storage integration",
-      "HTTP range-based streaming",
-      "Queue-based processing and backpressure"
+      "Designed REST APIs and a layered Spring Boot backend.",
+      "Implemented chunk-based video upload and upload-session management.",
+      "Integrated the Telegram Bot API for external chunk storage.",
+      "Stored video and chunk metadata, including Telegram file identifiers, in SQLite.",
+      "Implemented queue-based processing, retry handling and streaming endpoints.",
+      "Built a React upload interface and video player with backend API integration.",
+      "Designed playback to retrieve stored chunks and stream them to the client."
     ],
     "status": "Portfolio project",
     "url": "",
     "image": "assets/infinistream.png"
   },
   {
-    "name": "AI Knowledge Assistant",
-    "type": "RAG · Spring AI · MCP",
-    "description": "A planned demonstration project for asking questions over uploaded documents using retrieval-augmented generation.",
+    "name": "ResumeIQ",
+    "type": "AI-Powered Resume Screening & Job Matching",
+    "description": "An AI-powered resume analysis application that extracts resume information, analyzes job descriptions, compares candidate skills and requirements, and generates compatibility scores with feedback.",
     "stack": [
-      "Spring AI",
-      "RAG",
-      "Embeddings",
-      "Vector Store",
-      "React"
+      "Python",
+      "LLMs",
+      "AI Agents",
+      "Prompt Engineering",
+      "PDF Processing",
+      "DOCX Processing",
+      "Document Extraction"
+    ],
+    "color": "from-violet-500 to-fuchsia-600",
+    "details": [
+      "Designed a modular AI workflow for resume and job-description analysis.",
+      "Developed resume parsing and job-description parsing agents.",
+      "Implemented structured information extraction from documents.",
+      "Created resume scoring and candidate matching logic.",
+      "Compared skills, experience and education against job requirements.",
+      "Generated AI-assisted compatibility feedback.",
+      "Planned improvements include RAG, vector search, semantic resume search and candidate ranking."
+    ],
+    "status": "Portfolio project",
+    "url": "",
+    "image": ""
+  },
+  {
+    "name": "EnquiryManagement",
+    "type": "Student Enquiry Management System",
+    "description": "A Spring Boot MVC application for educational institutions to manage student enquiries from registration through admission, with authentication, enquiry tracking, course management and dashboard reporting.",
+    "stack": [
+      "Java",
+      "Spring Boot",
+      "Spring MVC",
+      "Spring Data JPA",
+      "Hibernate",
+      "Thymeleaf",
+      "MySQL",
+      "JavaMail",
+      "Maven"
     ],
     "color": "from-emerald-500 to-teal-600",
     "details": [
-      "Document ingestion and text extraction",
-      "Embedding generation and vector search",
-      "Context-grounded LLM responses",
-      "Optional MCP tool integration"
+      "Designed a layered Spring Boot MVC architecture.",
+      "Developed controllers, service classes, JPA entities and repositories.",
+      "Implemented user registration, account activation, account unlock and login workflows.",
+      "Built student enquiry and course management features.",
+      "Implemented enquiry status tracking, search and filtering.",
+      "Integrated JavaMail for account activation and notification emails.",
+      "Created DTOs, form validation and dashboard statistics.",
+      "Built server-rendered pages using Thymeleaf."
     ],
-    "status": "Planned portfolio build",
+    "status": "Portfolio project",
     "url": "",
-    "image": "assets/ai-assistant.png"
+    "image": ""
+  },
+  {
+    "name": "EmailSendToHR",
+    "type": "Personalized Job Application Email Sender",
+    "description": "A full-stack Spring Boot and React application that helps job seekers manage reusable email templates and send personalized job application emails to HR contacts.",
+    "stack": [
+      "Java",
+      "Spring Boot",
+      "Spring Data JPA",
+      "JavaMail API",
+      "React",
+      "Axios",
+      "React Router",
+      "Vite",
+      "Maven"
+    ],
+    "color": "from-orange-500 to-rose-600",
+    "details": [
+      "Designed REST APIs for email template management and sending workflows.",
+      "Implemented create, edit and delete operations for reusable templates.",
+      "Built backend services for processing email requests.",
+      "Organized backend code using controller, service and repository layers.",
+      "Developed React template-management pages and email forms.",
+      "Integrated the frontend with backend APIs using Axios.",
+      "Designed a responsive dashboard and reusable UI components."
+    ],
+    "status": "Portfolio project",
+    "url": "",
+    "image": ""
+  },
+  {
+    "name": "LoanLeLo",
+    "type": "Affiliate Marketing Platform",
+    "description": "A web application for affiliate marketers, with a Java backend and a responsive React interface.",
+    "stack": [
+      "Java",
+      "Spring Boot",
+      "WebFlux",
+      "Spring Data JPA",
+      "Spring Security",
+      "React",
+      "Axios",
+      "Tailwind CSS"
+    ],
+    "color": "from-violet-500 to-indigo-600",
+    "details": [
+      "Developed backend APIs and application workflows.",
+      "Worked with Spring WebFlux and Spring Data JPA.",
+      "Implemented authentication and access-control functionality using Spring Security.",
+      "Built a responsive React interface.",
+      "Integrated the frontend with backend APIs."
+    ],
+    "status": "Portfolio project",
+    "url": "",
+    "image": "assets/loanlelo.png"
   }
 ]

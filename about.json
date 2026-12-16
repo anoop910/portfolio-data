@@ -1,10 +1,10 @@
 {
-  "badge": "SOFTWARE · AI · FULL STACK",
-  "headline": "A Java Full-Stack & AI Developer building useful software.",
-  "summary": "A Java Full-Stack & AI Developer building secure backend systems, modern web applications and intelligent software experiences.",
+  "badge": "JAVA · FULL STACK · AI",
+  "headline": "A Full Stack Java Developer building backend systems and AI-powered applications.",
+  "summary": "I am a software developer specializing in Java, Spring Boot, FastAPI, Python, React and SQL. I enjoy building backend systems, REST APIs, AI-powered applications and modular software architectures. My interests include RAG, LLMs, semantic search, backend engineering and intelligent automation.",
   "sectionEyebrow": "ABOUT ME",
   "sectionTitle": "Engineering with purpose.",
-  "sectionSubtitle": "I enjoy turning practical problems into clean, useful software.",
+  "sectionSubtitle": "I learn by building practical software, exploring system architecture and solving engineering problems.",
   "highlights": [
     {
       "title": "Backend-first",
@@ -22,9 +22,12 @@
   "featuredTechnologies": [
     "Java",
     "Spring Boot",
+    "FastAPI",
+    "Python",
     "React",
-    "Spring AI",
+    "SQL",
     "RAG",
-    "MCP"
+    "LLMs",
+    "FAISS"
   ]
 }

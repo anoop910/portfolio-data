@@ -1,52 +1,108 @@
 [
   {
-    "name": "Backend",
-    "icon": "Server",
+    "name": "Programming Languages",
+    "icon": "Code2",
     "items": [
       "Java",
-      "Spring Boot",
-      "Spring Security",
-      "Spring Data JPA",
-      "Hibernate",
-      "REST APIs",
-      "WebFlux",
-      "Microservices"
+      "Python",
+      "JavaScript",
+      "SQL"
     ]
   },
   {
-    "name": "Frontend",
+    "name": "Backend Development",
+    "icon": "Server",
+    "items": [
+      "Spring Boot",
+      "Spring MVC",
+      "Spring Security",
+      "Spring Data JPA",
+      "Hibernate",
+      "FastAPI",
+      "REST APIs",
+      "JWT",
+      "Maven",
+      "WebFlux"
+    ]
+  },
+  {
+    "name": "Frontend Development",
     "icon": "Monitor",
     "items": [
-      "React.js",
-      "JavaScript",
-      "HTML5",
-      "CSS3",
+      "React",
+      "Thymeleaf",
+      "HTML",
+      "CSS",
       "Tailwind CSS",
+      "Axios",
+      "React Router",
       "Vite"
     ]
   },
   {
-    "name": "AI Engineering",
-    "icon": "BrainCircuit",
-    "items": [
-      "Spring AI",
-      "LLM Integration",
-      "RAG",
-      "Embeddings",
-      "Vector Databases",
-      "MCP"
-    ]
-  },
-  {
-    "name": "Tools & Data",
+    "name": "Databases",
     "icon": "Database",
     "items": [
       "MySQL",
       "SQLite",
+      "SQL Database Design",
+      "JPQL"
+    ]
+  },
+  {
+    "name": "AI & Document Intelligence",
+    "icon": "BrainCircuit",
+    "items": [
+      "LLMs",
+      "RAG",
+      "Prompt Engineering",
+      "AI Agents",
+      "Resume Parsing",
+      "Semantic Search",
+      "Embedding Search",
+      "Sentence Transformers",
+      "FAISS",
+      "Docling"
+    ]
+  },
+  {
+    "name": "Integrations & APIs",
+    "icon": "Globe",
+    "items": [
+      "Telegram Bot API",
+      "JavaMail API",
+      "REST APIs",
+      "JSON",
+      "File Upload APIs"
+    ]
+  },
+  {
+    "name": "Tools & Engineering",
+    "icon": "Terminal",
+    "items": [
       "Git",
       "GitHub",
-      "Maven",
-      "Postman"
+      "Postman",
+      "VS Code",
+      "IntelliJ IDEA",
+      "PyCharm",
+      "OOP",
+      "Data Structures & Algorithms",
+      "Debugging",
+      "Modular Architecture"
+    ]
+  },
+  {
+    "name": "DevOps & Cloud Exposure",
+    "icon": "Laptop",
+    "items": [
+      "Docker",
+      "Kubernetes",
+      "AWS",
+      "Jenkins",
+      "CI/CD",
+      "Linux",
+      "SonarQube"
     ]
   }
 ]

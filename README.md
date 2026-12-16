@@ -31,7 +31,18 @@ Each app object has:
 - `subtitle`: app description.
 - `enabled`: set `false` to hide the app.
 
-You can reorder apps by changing their order in this array. The current React app supports the eight existing app types; adding an entirely new app requires adding its React view once.
+You can reorder apps by changing their order in this array. The current React app supports the existing app types; adding an entirely new app requires adding its React view once.
+
+## Populated portfolio content
+
+The current project catalogue includes:
+- InfiniStream — Telegram-based chunk upload and video streaming.
+- ResumeIQ — AI-powered resume screening and job matching.
+- EnquiryManagement — student enquiry management.
+- EmailSendToHR — personalized job application email sender.
+- LoanLeLo — affiliate marketing platform.
+
+The `assistant.json` knowledge base includes grounded answers about these projects, the documented Aeronspire internship, B.Tech education, technical skills and AI interests. The `knowledge/projects/` folder keeps the supplied project write-ups as editable reference documents.
 
 ## Example project
 
@@ -134,3 +145,10 @@ The desktop wallpaper picker includes four animated gradient presets:
 - `sunset-motion` — Dreamy Sunset
 
 These are CSS animated backgrounds, so no video files or extra dependencies are required. The selected wallpaper is saved in the visitor's browser. To add or remove options, edit the `wallpapers` array in `settings.json`; each option needs an `id`, `name`, and `className`. Dynamic animations respect the visitor's reduced-motion accessibility setting.
+
+
+## Data population notes
+
+The structured JSON content was populated from the supplied `knowledge.zip` project write-ups and personal knowledge base. The public profile keeps the existing GitHub and LinkedIn links and uses the email already present in the supplied CMS social-links file. The detailed personal knowledge-base file itself is not copied into this public repository because it contains private contact details.
+
+Some project records do not include repository or demo URLs in the supplied source material, so those links are left blank rather than guessed. Update project status, links, dates and current-focus fields as your work changes.

@@ -1,14 +1,10 @@
 [
   {
-    "qualification": "B.Tech — Computer Science & Engineering",
+    "qualification": "B.Tech — Computer Science and Engineering",
     "institution": "K K College of Engineering & Management",
+    "university": "Jharkhand University of Technology",
     "period": "2023–2026",
-    "description": "Update this record with your verified education details."
-  },
-  {
-    "qualification": "Project-based development",
-    "institution": "Independent software projects",
-    "period": "Ongoing",
-    "description": "Java backend, full-stack applications and AI learning projects"
+    "score": "CGPA: 7.56/10",
+    "description": "Studied Data Structures and Algorithms, Operating Systems, Database Management Systems, Computer Networks and Software Engineering."
   }
 ]

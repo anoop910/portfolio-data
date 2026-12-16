@@ -1,46 +1,120 @@
 {
-  "intro": "Hi! I'm the portfolio assistant. Ask me about Java, Spring Boot, React, Spring AI, projects or freelance services. This is a demo knowledge assistant until you connect a live Spring AI backend.",
-  "fallback": "Thanks for asking! For detailed project discussions, use the Contact app.",
+  "intro": "Hi! I'm Anoop Kumar's portfolio assistant. Ask me about his background, Java and Spring Boot skills, projects, internship, education or AI interests.",
+  "fallback": "I don't have a verified answer for that in Anoop's portfolio knowledge base. You can use the Contact app to ask him directly.",
   "knowledge": [
     {
       "keywords": [
-        "spring ai",
-        "rag",
-        "mcp",
-        "ai"
+        "infinistream",
+        "telegram video",
+        "video streaming",
+        "chunk upload",
+        "telegram storage"
       ],
-      "answer": "AI focus: Spring AI, LLM integration, retrieval-augmented generation (RAG), embeddings, vector databases and MCP. The AI Knowledge Assistant is a planned portfolio build until a working demo is available."
+      "answer": "InfiniStream is a full-stack video upload and streaming platform built with React and Spring Boot. It divides videos into chunks, uploads those chunks through the Telegram Bot API, and stores chunk identifiers and metadata in SQLite. Its backend includes upload sessions, queue-based processing, retry handling and streaming endpoints. The frontend provides upload progress and a video player."
     },
     {
       "keywords": [
-        "project",
+        "resumeiq",
+        "resume screening",
+        "resume parsing",
+        "job matching",
+        "resume score"
+      ],
+      "answer": "ResumeIQ is an AI-powered resume screening and job-matching application developed with Python. It uses document extraction and AI workflows to parse resumes and job descriptions, compare skills, experience and education, generate a compatibility score, and provide candidate feedback. Its documented AI components include resume parsing, job-description parsing and resume-scoring agents."
+    },
+    {
+      "keywords": [
+        "enquirymanagement",
+        "enquiry management",
+        "student enquiry",
+        "student admission"
+      ],
+      "answer": "EnquiryManagement is a Spring Boot MVC application for educational institutions to manage student enquiries from registration to admission. It uses Spring MVC, Spring Data JPA, Hibernate, Thymeleaf and MySQL. Features include user registration, account activation and unlock, login, enquiry CRUD, course management, status tracking, search, dashboard reporting, validation and JavaMail notifications."
+    },
+    {
+      "keywords": [
+        "emailsendtohr",
+        "email send to hr",
+        "job application email",
+        "email templates"
+      ],
+      "answer": "EmailSendToHR is a Spring Boot and React application for creating reusable job-application email templates and sending personalized emails to HR contacts. It includes template CRUD, email forms, REST API integration, a service and repository layer, and JavaMail-based email processing."
+    },
+    {
+      "keywords": [
         "loanlelo",
-        "infinistream"
+        "affiliate marketing"
       ],
-      "answer": "Featured work includes LoanLeLo, an affiliate marketing platform using Spring Boot and React, and InfiniStream, a chunk-based video storage and streaming system using Java, Spring Boot and HTTP range requests."
+      "answer": "LoanLeLo is an affiliate marketing tool. The portfolio records its stack as Java, Spring Boot, WebFlux, Spring Data JPA, Spring Security, React, Axios and Tailwind CSS. The work includes backend workflows, authentication and access control, and a responsive React interface."
     },
     {
       "keywords": [
-        "skill",
-        "technology",
-        "stack"
+        "aeronspire",
+        "internship",
+        "work experience",
+        "experience"
       ],
-      "answer": "The core stack includes Java, Spring Boot, Spring Security, Spring Data JPA, React, JavaScript, Tailwind CSS, MySQL, SQLite, Spring AI, RAG, embeddings and MCP."
+      "answer": "Anoop completed a Spring Boot Developer internship at Aeronspire from June 2025 to July 2025. The documented work includes developing REST APIs with Spring Boot and using Spring Security, JWT, Spring Data JPA, MySQL, Maven, Git and Postman, along with backend bug fixing and performance improvements."
     },
     {
       "keywords": [
-        "hire",
+        "education",
+        "btech",
+        "college",
+        "university",
+        "cgpa"
+      ],
+      "answer": "Anoop's B.Tech in Computer Science and Engineering is listed at K K College of Engineering & Management, affiliated with Jharkhand University of Technology, for 2023–2026. The knowledge base lists a CGPA of 7.56/10."
+    },
+    {
+      "keywords": [
+        "skills",
+        "technical skills",
+        "technology stack",
+        "tech stack"
+      ],
+      "answer": "Anoop's documented skills include Java, Python, JavaScript, SQL, Spring Boot, Spring MVC, Spring Security, Spring Data JPA, Hibernate, FastAPI, REST APIs, React, Thymeleaf, Tailwind CSS, MySQL, SQLite, LLMs, RAG, prompt engineering, AI agents, FAISS, Docling, Git, GitHub and Postman."
+    },
+    {
+      "keywords": [
+        "ai",
+        "rag",
+        "llm",
+        "semantic search",
+        "vector database",
+        "ai agents"
+      ],
+      "answer": "Anoop's AI interests include LLMs, retrieval-augmented generation (RAG), prompt engineering, AI agents, resume parsing, semantic search and embedding search. His ResumeIQ project applies document extraction and AI-based matching to resume screening."
+    },
+    {
+      "keywords": [
+        "architecture",
+        "layered architecture",
+        "controller",
         "service",
-        "freelance"
+        "repository"
       ],
-      "answer": "Services include Spring Boot REST API development, JWT authentication and RBAC, React frontend development, and Spring AI/LLM integration."
+      "answer": "The documented projects use layered application patterns. EnquiryManagement separates Thymeleaf presentation, Spring MVC controllers, service logic, repositories and MySQL persistence. EmailSendToHR uses a React frontend, Spring Boot REST APIs, service layer, repository layer and a relational database. InfiniStream separates its React frontend, REST API layer, upload services, queue processing, Telegram integration, metadata and streaming services."
     },
     {
       "keywords": [
         "contact",
-        "email"
+        "email",
+        "hire",
+        "freelance"
       ],
-      "answer": "You can reach me using the email address shown in the Contact app."
+      "answer": "You can contact Anoop using the email and social links displayed in the Contact app of this portfolio."
+    },
+    {
+      "keywords": [
+        "currently learning",
+        "learning",
+        "langgraph",
+        "llamaindex",
+        "qdrant",
+        "redis"
+      ],
+      "answer": "The personal knowledge base lists LangGraph, LlamaIndex, Qdrant, Redis, Docker, Kubernetes, cloud deployment and AI agent development among Anoop's current learning topics."
     }
   ]
 }

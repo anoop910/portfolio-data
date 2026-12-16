@@ -1,11 +1,11 @@
 {
-  "name": "Anoop kumar",
-  "role": "Java Full-Stack & AI Developer",
-  "location": "India · Available for freelance",
-  "email": "hello@example.com",
+  "name": "Anoop Kumar",
+  "role": "Full Stack Java Developer & AI Developer",
+  "location": "India",
+  "email": "anoop91098@gmail.com",
   "github": "https://github.com/anoop910",
   "linkedin": "https://www.linkedin.com/in/anoop-6996-kr/",
   "fiverr": "https://www.fiverr.com/",
-  "resume": "https://raw.githubusercontent.com/anoop910/portfolio-data/main/assets/resume.pdf",
-  "description": "I build secure backend systems, modern web applications and AI-powered experiences with Java, Spring Boot, React and Spring AI."
+  "resume": "https://raw.githubusercontent.com/anoop910/my-portfolio-data/main/assets/resume.pdf",
+  "description": "I build backend applications and full-stack software using Java, Spring Boot, FastAPI, Python and React. I enjoy designing REST APIs, integrating external services, and exploring AI applications involving LLMs, RAG, semantic search and automation."
 }

@@ -1,1 +1,8 @@
-[]
+[
+  {
+    "role": "Spring Boot Developer Intern",
+    "company": "Aeronspire",
+    "period": "June 2025 – July 2025",
+    "description": "Developed REST APIs using Spring Boot and worked with Spring Security, JWT, Spring Data JPA, MySQL, Maven, Git and Postman. Contributed to backend performance improvements, bug fixes and team collaboration."
+  }
+]

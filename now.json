@@ -1,143 +1,120 @@
-
 {
   "statusLabel": "BUILDING IN PUBLIC",
-  "headline": "Building, learning and experimenting.",
-  "intro": "Welcome to my developer journal! Follow my journey as I build software projects, explore backend engineering, learn new technologies and experiment with AI.",
-  "lastUpdated": "2026-12-15",
-
-  "currentlyBuilding": "Developing my personal macOS-inspired portfolio and working on Java and Spring Boot projects.",
-  "currentlyLearning": "Apache Kafka, Java Collections, Spring AI, RAG and Model Context Protocol.",
-  "exploring": "AI-powered applications, scalable video streaming, automation and computer vision.",
-
+  "headline": "Building backend systems and exploring AI.",
+  "intro": "A public snapshot of the software projects, technologies and engineering topics I'm working with and learning about.",
+  "lastUpdated": "2026-12-16",
+  "currentlyBuilding": "Extending my macOS-inspired developer portfolio with a public development journal and GitHub-CMS-driven content.",
+  "currentlyLearning": "LangGraph, LlamaIndex, Qdrant, Redis, Docker, Kubernetes, cloud deployment and AI agent development.",
+  "exploring": "Backend engineering, distributed systems, software architecture, vector databases and intelligent automation.",
   "updates": [
     {
-      "id": "build-001",
-      "date": "2026-12-15",
+      "id": "portfolio-cms-20261216",
+      "date": "2026-12-16",
       "category": "build",
-      "title": "Building my macOS-inspired developer portfolio",
+      "title": "Expanding my portfolio knowledge base",
       "project": "Personal Portfolio",
-      "content": "Creating an interactive developer portfolio inspired by macOS. Working with React, Vite and Tailwind CSS, including desktop windows, Dock, Launchpad and a public development journal.",
-      "tags": ["React", "Vite", "Tailwind CSS", "JavaScript"],
+      "content": "Organizing project documentation, technical skills, education and experience into structured GitHub CMS data so visitors can explore my work and ask the portfolio assistant about it.",
+      "tags": [
+        "React",
+        "GitHub CMS",
+        "JSON",
+        "Portfolio"
+      ],
       "link": ""
     },
     {
-      "id": "build-002",
-      "date": "2026-12-15",
+      "id": "project-infinistream",
+      "date": "",
       "category": "build",
-      "title": "InfiniStream - Video streaming platform",
+      "title": "InfiniStream — chunk-based video upload and streaming",
       "project": "InfiniStream",
-      "content": "Exploring a video streaming architecture using Java, Spring Boot and Telegram storage. The goal is to upload video chunks and stream content without merging all chunks into a single file.",
-      "tags": ["Java", "Spring Boot", "HLS", "HTTP Range", "Telegram API"],
+      "content": "Documented architecture: React frontend, Spring Boot REST APIs, upload sessions, chunk processing, Telegram Bot API storage, SQLite metadata and streaming endpoints. The project documentation also describes retry handling and queue-based processing.",
+      "tags": [
+        "Java",
+        "Spring Boot",
+        "React",
+        "Telegram Bot API",
+        "SQLite",
+        "Streaming"
+      ],
       "link": ""
     },
     {
-      "id": "build-003",
-      "date": "2026-12-15",
+      "id": "project-resumeiq",
+      "date": "",
       "category": "build",
-      "title": "Developing ResumeIQ",
+      "title": "ResumeIQ — AI-powered resume screening",
       "project": "ResumeIQ",
-      "content": "Working on a resume parsing and retrieval-augmented generation application. Exploring document processing, embeddings, vector search and semantic retrieval.",
-      "tags": ["Python", "RAG", "FAISS", "LangChain", "Docling"],
+      "content": "Building an AI workflow around document extraction, resume parsing, job-description parsing, candidate matching, compatibility scoring and feedback generation.",
+      "tags": [
+        "Python",
+        "LLMs",
+        "AI Agents",
+        "Document Processing"
+      ],
       "link": ""
     },
     {
-      "id": "build-004",
-      "date": "2026-12-15",
+      "id": "project-enquiry-management",
+      "date": "",
       "category": "build",
-      "title": "LoanLeLo - Affiliate marketing platform",
-      "project": "LoanLeLo",
-      "content": "Developed an affiliate marketing tool using Spring Boot, WebFlux, Spring Data JPA, Spring Security and React.",
-      "tags": ["Java", "Spring Boot", "WebFlux", "React", "MySQL"],
+      "title": "EnquiryManagement — student enquiry workflow",
+      "project": "EnquiryManagement",
+      "content": "A Spring Boot MVC application covering user registration and authentication, enquiry and course management, status tracking, search, dashboard reporting and JavaMail notifications.",
+      "tags": [
+        "Java",
+        "Spring Boot",
+        "Thymeleaf",
+        "MySQL",
+        "JavaMail"
+      ],
       "link": ""
     },
     {
-      "id": "learn-001",
-      "date": "2026-12-15",
-      "category": "learn",
-      "title": "Learning Apache Kafka",
-      "project": "Backend Engineering",
-      "content": "Studying distributed event streaming, Kafka architecture, producers, consumers, brokers, topics, partitions, offsets and consumer groups.",
-      "tags": ["Apache Kafka", "Java", "Microservices"],
+      "id": "project-email-send-hr",
+      "date": "",
+      "category": "build",
+      "title": "EmailSendToHR — personalized job application emails",
+      "project": "EmailSendToHR",
+      "content": "A full-stack application for reusable email templates and personalized HR emails, using React, Spring Boot REST APIs and JavaMail.",
+      "tags": [
+        "Java",
+        "Spring Boot",
+        "React",
+        "JavaMail",
+        "REST API"
+      ],
       "link": ""
     },
     {
-      "id": "learn-002",
-      "date": "2026-12-15",
+      "id": "learn-ai-agents",
+      "date": "",
       "category": "learn",
-      "title": "Advanced Java Collections Framework",
-      "project": "Java Interview Preparation",
-      "content": "Studying List, Set, Map, Queue, HashMap internals, hashing, collision handling, time complexity, memory behavior and collection implementation details.",
-      "tags": ["Java", "Collections", "Data Structures", "Algorithms"],
-      "link": ""
-    },
-    {
-      "id": "learn-003",
-      "date": "2026-12-15",
-      "category": "learn",
-      "title": "Exploring Spring AI",
-      "project": "AI Application Development",
-      "content": "Learning how to integrate AI models into Java applications using Spring AI, model integrations, prompt engineering and AI-powered services.",
-      "tags": ["Java", "Spring AI", "LLM", "AI"],
-      "link": ""
-    },
-    {
-      "id": "learn-004",
-      "date": "2026-12-15",
-      "category": "learn",
-      "title": "Understanding RAG and MCP",
+      "title": "Exploring AI agent development",
       "project": "AI Engineering",
-      "content": "Exploring retrieval-augmented generation, vector databases, embeddings, context retrieval and Model Context Protocol for connecting AI applications with external tools.",
-      "tags": ["RAG", "MCP", "Vector Database", "AI Agents"],
+      "content": "The personal knowledge base lists LangGraph and LlamaIndex among the learning topics, alongside RAG, LLMs, semantic search and embedding search.",
+      "tags": [
+        "LangGraph",
+        "LlamaIndex",
+        "RAG",
+        "LLMs"
+      ],
       "link": ""
     },
     {
-      "id": "learn-005",
-      "date": "2026-12-15",
+      "id": "learn-platform",
+      "date": "",
       "category": "learn",
-      "title": "Improving SQL and database knowledge",
-      "project": "Database Engineering",
-      "content": "Practising SQL queries, joins, normalization, grouping, aggregate functions, subqueries and department-wise salary queries.",
-      "tags": ["SQL", "MySQL", "Database", "DBMS"],
-      "link": ""
-    },
-    {
-      "id": "experiment-001",
-      "date": "2026-12-15",
-      "category": "experiment",
-      "title": "AI-powered video generation",
-      "project": "AI Animation",
-      "content": "Experimenting with automated cinematic 3D animation generation using Blender, Python, FFmpeg and AI-assisted video planning.",
-      "tags": ["Python", "Blender", "AI", "FFmpeg", "Video Generation"],
-      "link": ""
-    },
-    {
-      "id": "experiment-002",
-      "date": "2026-12-15",
-      "category": "experiment",
-      "title": "Building a low-cost autonomous vehicle prototype",
-      "project": "Autonomous Vehicle Research",
-      "content": "Exploring a low-cost autonomous vehicle concept using smartphone processing, object detection and external sensors. Investigating computer vision approaches for rural-road navigation.",
-      "tags": ["Computer Vision", "YOLO", "Android", "Sensors", "Python"],
-      "link": ""
-    },
-    {
-      "id": "experiment-003",
-      "date": "2026-12-15",
-      "category": "experiment",
-      "title": "Exploring local AI models",
-      "project": "Local AI Research",
-      "content": "Experimenting with locally hosted language models, Ollama, model deployment and connecting AI models with Java applications.",
-      "tags": ["Ollama", "LLM", "Java", "Spring AI"],
-      "link": ""
-    },
-    {
-      "id": "experiment-004",
-      "date": "2026-12-15",
-      "category": "experiment",
-      "title": "Exploring real-time video streaming",
-      "project": "InfiniStream Research",
-      "content": "Investigating chunk-based video processing, HTTP range requests, buffering, backpressure and streaming performance.",
-      "tags": ["Video Streaming", "Java", "HTTP", "HLS", "Backend"],
+      "title": "Learning infrastructure and data technologies",
+      "project": "Backend & Cloud Engineering",
+      "content": "Current learning topics recorded in the knowledge base include Qdrant, Redis, Docker, Kubernetes and cloud deployment.",
+      "tags": [
+        "Qdrant",
+        "Redis",
+        "Docker",
+        "Kubernetes",
+        "Cloud"
+      ],
       "link": ""
     }
   ]
